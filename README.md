@@ -1,196 +1,119 @@
 <div align="center">
 
-# 👋 Salut, moi c'est Eloan !
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,100:2454a6&amp;height=160&amp;section=header&amp;text=Eloan&amp;fontSize=50&amp;fontColor=ffffff&amp;fontAlignY=35"
+  width="100%"
+  alt="Eloan"
+/>
 
-### 💻 Développeur passionné • 🎮 Gamer • ✈️ Simmer Flight Simulator
+**Étudiant en informatique · Développement web et outils Windows**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Bienvenue+sur+mon+profil+GitHub+!;Developpeur+en+apprentissage;Passionne+d'informatique;Toujours+en+train+d'apprendre" alt="Typing SVG"/>
-</p>
+[Projets](#projets) · [Ce-que-jutilise](#ce-que-jutilise) · [Activité GitHub](#activite-github)
 
-![Profile Views](https://komarev.com/ghpvc/?username=pharos-off&color=blue&style=for-the-badge)
-
-[![GitHub followers](https://img.shields.io/github/followers/pharos-off?style=for-the-badge)](https://github.com/pharos-off)
-[![GitHub Stars](https://img.shields.io/github/stars/pharos-off?style=for-the-badge)](https://github.com/pharos-off)
+![Visites du profil](https://komarev.com/ghpvc/?username=pharos-off&label=Visites&color=2454a6&style=flat)
+[![Abonnés GitHub](https://img.shields.io/github/followers/pharos-off?label=Abonn%C3%A9s&style=flat&color=2454a6)](https://github.com/pharos-off?tab=followers)
+[![Étoiles GitHub](https://img.shields.io/github/stars/pharos-off?label=%C3%89toiles&style=flat&color=2454a6)](https://github.com/pharos-off?tab=repositories)
 
 </div>
 
 ---
 
-# 🚀 À propos de moi
+## À propos
 
-> *"Chaque projet est une nouvelle occasion d'apprendre quelque chose."*
+Salut, moi c’est Eloan. Je suis étudiant en informatique et je passe une partie de mon temps libre à coder. Je fais du web, je teste des idées d’applications pour Windows et j’écris parfois des scripts pour automatiser les tâches que je répète souvent.
 
-Je suis un **étudiant en informatique**, passionné par le développement, les nouvelles technologies et l'aviation.
+J’aime bien partir d’un problème concret. **FileFlow**, par exemple, est un gestionnaire de fichiers avec une interface web. C’est le genre de projet qui me plaît parce qu’on peut s’en servir une fois terminé.
 
-J'aime créer des projets utiles, expérimenter de nouvelles idées et apprendre de nouveaux langages.
-
----
-
-# 📌 Ce que je fais
-
-- 💻 Développement d'applications
-- 🌐 Développement Web
-- ⚙️ Automatisation
-- 📂 Outils Windows
-- 🖥️ Logiciels Desktop
-- ✈️ Microsoft Flight Simulator
-- 🎮 Gaming
-- 🔍 Découverte de nouvelles technologies
-
----
-
-# 🛠️ Langages & Outils
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript,python,java,cs,cpp,git,github,vscode,windows,linux"/>
-
-</p>
-
----
-
-# 📊 Mes statistiques GitHub
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=pharos-off&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pharos-off&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🔥 Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=pharos-off&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🏆 Trophées GitHub
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=pharos-off&theme=tokyonight&no-frame=true&margin-w=15"/>
-
-</p>
-
----
-
-# 📈 Activité
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pharos-off&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🎯 Mes objectifs
-
-- ✅ Développer des projets utiles
-- 🚀 Apprendre toujours plus
-- 💡 Découvrir de nouvelles technologies
-- 🌍 Contribuer à l'Open Source
-- 📚 Continuer à progresser chaque jour
-
----
-
-# 📂 Mes projets
+## Projets
 
 | Projet | Description | Statut |
-|---------|-------------|--------|
-| ~~Velkora-Client~~ | ~~Lanceur Minecraft personnalisé sans API ni publicité~~ | ~~🔴 Arrêt total du développement du launcher~~ |
-| FileFlow | Un gestionnaire de fichier avec interface WEB | 🟢 Terminé |
+| :--- | :--- | :--- |
+| **FileFlow** | Gestionnaire de fichiers utilisable depuis un navigateur. | Terminé |
+| **Velkora-Client** | Ancien projet de launcher Minecraft personnalisé, sans API ni publicité. | Développement arrêté |
 
----
+[Voir mes dépôts publics](https://github.com/pharos-off?tab=repositories)
 
-# 💡 Citation
+## Ce que j’utilise
 
-> **"Le meilleur moyen de prédire l'avenir est de l'inventer."**
->
-> *Alan Kay*
+<div align="center">
+  <img
+    src="https://skillicons.dev/icons?i=html,css,js,py,java,cs,cpp,git,github,vscode,windows,linux&amp;perline=6"
+    alt="HTML, CSS, JavaScript, Python, Java, C#, C++, Git, GitHub, VS Code, Windows et Linux"
+  />
+</div>
 
----
-
-# 📚 J'apprends actuellement
-
-- JavaScript
-- Python
-- Git
-- GitHub
-- Développement Desktop
-
----
-
-# 🎮 Centres d'intérêt
-
-- 💻 Informatique
-- ✈️ Aviation
-- 🎮 Jeux vidéo
-- 🧠 Nouvelles technologies
-- 🔧 Développement
-
----
-
-# 📫 Me contacter
-
-<p align="center">
-
-<a href="https://github.com/pharos-off">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
-
----
+| | |
+| :--- | :--- |
+| **Web** | HTML, CSS et JavaScript |
+| **Scripts et automatisation** | Python |
+| **Langages que j’ai aussi essayés** | Java, C# et C++ |
+| **Environnement** | Windows 11, Visual Studio Code, Git et GitHub |
 
 <details>
-<summary>📖 Quelques informations supplémentaires</summary>
+<summary>Ce que j’apprends en ce moment</summary>
 
-### 💻 Configuration
-
-```txt
-OS       : Windows 11
-IDE      : Visual Studio Code
-Git      : Oui
-Coffee   : ☕
-```
-
-### 🎯 Philosophie
-
-- Toujours apprendre
-- Toujours améliorer
-- Toujours partager
+- Je travaille surtout **JavaScript** et **Python** sur mes projets.
+- Je me familiarise avec **Linux** et je prends de meilleures habitudes avec **Git**.
+- J’aimerais approfondir le **développement desktop** et faire mes premières contributions à des projets open source.
 
 </details>
 
----
+<a id="activite-github"></a>
 
-<details>
-<summary>⚡ Fun Facts</summary>
-
-- ✈️ Passionné de Flight Simulator
-- 💻 J'aime créer des outils utiles
-- 🚀 J'aime découvrir de nouvelles technologies
-- 🎮 Je joue aussi pendant mon temps libre 😄
-
-</details>
-
----
+## Activité GitHub
 
 <div align="center">
 
-## ⭐ Merci de visiter mon profil !
+<img
+  src="https://github-readme-stats.vercel.app/api?username=pharos-off&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;locale=fr"
+  height="160"
+  alt="Statistiques GitHub de pharos-off"
+/>
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=pharos-off&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;locale=fr"
+  height="160"
+  alt="Langages les plus présents dans mes dépôts"
+/>
 
-Si un projet te plaît, pense à lui laisser une ⭐ !
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:1E90FF&height=120&section=footer"/>
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=pharos-off&amp;theme=github-compact&amp;hide_border=true&amp;hide_title=true"
+  width="100%"
+  alt="Graphique de mes contributions récentes"
+/>
 
 </div>
+
+<details>
+<summary>Série de contributions et trophées</summary>
+
+<br />
+
+<div align="center">
+
+<img
+  src="https://streak-stats.demolab.com?user=pharos-off&amp;theme=github-dark-blue&amp;hide_border=true&amp;locale=fr"
+  alt="Série de contributions GitHub"
+/>
+
+<img
+  src="https://github-profile-trophy.vercel.app/?username=pharos-off&amp;theme=darkhub&amp;no-frame=true&amp;no-bg=true&amp;column=6"
+  alt="Trophées GitHub"
+/>
+
+</div>
+
+</details>
+
+## En dehors du code
+
+Je m’intéresse à l’aviation et je joue à **Microsoft Flight Simulator**. Entre ça et les autres jeux vidéo, je passe aussi pas mal de temps devant un écran quand VS Code est fermé.
+
+---
+
+Si tu as une idée ou que tu repères un bug dans un de mes projets, tu peux ouvrir une issue dans le dépôt concerné.
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,100:2454a6&amp;height=85&amp;section=footer"
+  width="100%"
+  alt=""
+/>
