@@ -29,7 +29,7 @@ J’aime bien partir d’un problème concret. **FileFlow**, par exemple, est un
 | Projet | Description | Statut |
 | :--- | :--- | :--- |
 | **FileFlow** | Gestionnaire de fichiers utilisable depuis un navigateur. | Terminé |
-| **Velkora** | Launcher minecraft custom pour le serveur officiel d'antaryum (antaryum.fr) | Développement arrêté |
+| **Velkora** | Launcher minecraft custom pour le serveur officiel d'antaryum (antaryum.fr) | Développement terminé |
 
 [Voir mes dépôts publics](https://github.com/pharos-off?tab=repositories)
 
